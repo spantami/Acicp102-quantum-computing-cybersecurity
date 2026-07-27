@@ -1,8 +1,4 @@
-# Acicp102-quantum-computing-cybersecurity
-ICDFA Cohort 11 - ACICP102: Quantum Computing for Cybersecurity &amp; Critical Infrastructure
-
-
-# Quantum Computing for Cybersecurity & Critical Infrastructure
+# ACICP102 – Quantum Computing for Cybersecurity & Critical Infrastructure
 
 ## Student Information
 
@@ -14,12 +10,12 @@ ICDFA Cohort 11 - ACICP102: Quantum Computing for Cybersecurity &amp; Critical I
 
 ## Course Information
 
-- **Course Code:** COURSE_CODE
-- **Course Title:** COURSE TITLE
+- **Course Code:** ACICP102
+- **Course Title:** Quantum Computing for Cybersecurity & Critical Infrastructure
 
 ## Repository Purpose
 
-This repository contains all coursework, laboratory exercises, assignments, projects, notes, and supporting materials for this course.
+This repository contains coursework, laboratory exercises, assignments, projects, notes and supporting materials for ACICP102.
 
 ## Repository Structure
 
@@ -28,7 +24,3 @@ This repository contains all coursework, laboratory exercises, assignments, proj
 - Projects
 - Notes
 - Resources
-
-## Academic Integrity
-
-This repository is maintained for academic purposes in accordance with ICDFA guidelines.
