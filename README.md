@@ -2,7 +2,7 @@
 ICDFA Cohort 11 - ACICP102: Quantum Computing for Cybersecurity &amp; Critical Infrastructure
 
 
-# COURSE_CODE – COURSE TITLE
+# Quantum Computing for Cybersecurity & Critical Infrastructure
 
 ## Student Information
 
